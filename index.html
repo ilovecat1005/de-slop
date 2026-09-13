@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>De-Slop — 去掉文字裡的 AI 味</title>
+  <meta name="description" content="貼上文字，清掉常見的 AI 腔調：填充開場白、空泛用詞、樣板句。在瀏覽器裡完成，文字不會離開你的電腦。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">De-Slop</div>
+    <a class="gh-link" href="https://github.com/ilovecat1005/de-slop" target="_blank" rel="noopener">GitHub</a>
+  </header>
+
+  <main>
+    <h1>去掉文字裡的 AI 味</h1>
+    <p class="tagline">
+      「總而言之」「至關重要」「It is important to note that」——這些句子一出口，大家就知道是 AI 寫的。
+      貼上文字，這裡會刪掉填充開場白、換掉空泛用詞、標記可疑的樣板詞。你可以逐項檢查再複製。
+    </p>
+
+    <div class="panes">
+      <section class="pane">
+        <div class="pane-head">
+          <h2>貼上文字</h2>
+          <button id="clear-btn" class="ghost small">清空</button>
+        </div>
+        <textarea id="input" placeholder="在此貼上要處理的文字…" spellcheck="false"></textarea>
+      </section>
+
+      <section class="pane">
+        <div class="pane-head">
+          <h2>處理結果</h2>
+          <button id="copy-btn" class="primary small">複製結果</button>
+        </div>
+        <div id="output" class="output"><p class="muted">結果會在這裡出現。</p></div>
+        <div class="view-toggle">
+          <label><input type="radio" name="view" value="diff" checked /> 顯示修改</label>
+          <label><input type="radio" name="view" value="plain" /> 純文字</label>
+        </div>
+      </section>
+    </div>
+
+    <p id="stats" class="stats"></p>
+
+    <details class="rules-box">
+      <summary>目前有哪些規則？</summary>
+      <div id="rules-list"></div>
+      <p class="muted">規則都寫在 <code>rules.js</code>，歡迎開 issue 或 PR 提交新的樣板句。判斷標準只有一個：拿掉或換掉之後，句子確實更自然。</p>
+    </details>
+
+    <p class="privacy">這一頁没有後端、没有統計、没有外部請求。你貼的文字只存在這個分頁裡。</p>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
