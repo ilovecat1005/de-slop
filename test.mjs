@@ -44,7 +44,13 @@ check("mixed output", r.result === "這個非常重要的功能可以幫助你�
 // 空輸入
 check("empty input", clean("").result === "" && !clean("").changed);
 
-check("rule lists non-empty", DELETE_RULES.length >= 15 && REPLACE_RULES.length >= 15 && FLAG_RULES.length >= 5);
+check("rule lists non-empty", DELETE_RULES.length >= 20 && REPLACE_RULES.length >= 20 && FLAG_RULES.length >= 10);
+
+// 新規則
+r = clean("我們要對這份報告進行分析。");
+check("進行X 規則", r.result === "我們要對這份報告分析。", JSON.stringify(r.result));
+r = clean("眾所皆知，這個產品很有競爭力。");
+check("眾所皆知 刪除", r.result === "這個產品很有競爭力。" && r.deleted === 1, JSON.stringify(r.result));
 
 if (failures) { console.error(`\n${failures} test(s) failed`); process.exit(1); }
 console.log("\nAll tests passed");

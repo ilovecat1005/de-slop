@@ -6,11 +6,13 @@
 
 export const DELETE_RULES = [
   "總而言之，", "綜上所述，", "簡而言之，", "值得注意的是，", "值得一提的是，",
-  "不難發現，", "眾所周知，", "毫無疑問地，", "毫無疑問，", "顯而易見地，",
-  "不可否認地，", "在我看來，", "有效地", "更好地", "極大地",
+  "不難發現，", "眾所周知，", "眾所皆知，", "毫無疑問地，", "毫無疑問，",
+  "顯而易見地，", "不可否認地，", "在我看來，", "不得不說，", "可以這麼說，",
+  "在某種程度上，", "有效地", "更好地", "極大地",
   "It is worth noting that ", "It's worth noting that ",
   "It is important to note that ", "It's important to note that ",
   "In today's fast-paced world, ", "Needless to say, ",
+  "It goes without saying that ", "At its core, ",
 ];
 
 export const REPLACE_RULES = [
@@ -25,6 +27,10 @@ export const REPLACE_RULES = [
   ["助力", "幫助"],
   ["深入探討", "深入討論"],
   ["進行深入的", "深入"],
+  ["進行優化", "優化"],
+  ["進行修改", "修改"],
+  ["進行討論", "討論"],
+  ["進行分析", "分析"],
   ["做出了重大的", "做出重要的"],
   ["utilize", "use"],
   ["leverage", "use"],
@@ -39,7 +45,8 @@ export const REPLACE_RULES = [
 
 export const FLAG_RULES = [
   "無縫", "革命性", "顛覆性", "一站式", "閉環", "抓手",
-  "deep dive into", "game-changer", "cutting-edge", "seamless",
+  "沉澱", "對標", "顆粒度", "底層邏輯", "組合拳",
+  "deep dive into", "game-changer", "cutting-edge", "seamless", "empower",
 ];
 
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
