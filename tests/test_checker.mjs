@@ -66,5 +66,28 @@ check("examples miss not broken", missBroken === 0, missBroken);
   check("10k chars under 1s", ms < 1000, ms);
 }
 
+
+// TWVariants：台灣寫法不標、建議字是台灣寫法
+{
+  for (const text of ["端午節吃粽子", "他是家裡的老么", "麵包發霉了",
+                      "廚房的灶台", "他是個書痴", "佳肴美酒"]) {
+    const marks = checkText(text, rules);
+    check(`not marked: ${text}`, marks.length === 0,
+          marks.map((m) => m.text).join(","));
+  }
+  const marks = checkText("因为众人没来", rules);
+  check("因为众人没来 suggestions",
+        marks.map((m) => m.suggest).join("") === "為眾沒來",
+        marks.map((m) => `${m.text}→${m.suggest}`).join(" "));
+  const variants = new Set(
+    readFileSync(new URL("../vendor/TWVariants.txt", import.meta.url), "utf-8")
+      .split("\n")
+      .filter((line) => line && !line.startsWith("#") && line.includes("\t"))
+      .map((line) => line.split("\t")[0]));
+  const bad = rules.filter((r) => r.type === "simplified" && variants.has(r.suggest));
+  check("no suggest in TWVariants first column", bad.length === 0,
+        bad.map((r) => `${r.match}→${r.suggest}`).join(" "));
+}
+
 if (failures) { console.error(`\n${failures} test(s) failed`); process.exit(1); }
 console.log("\nAll checker tests passed");
