@@ -26,7 +26,25 @@ export function checkText(text, rules, options = {}) {
   const skip = options.skip || new Set();
   const bounds = segmentBoundaries(text);
   const candidates = [];
+  const simplified = new Map();
   for (const rule of rules) {
+    if (rule.type === "simplified" && rule.match.length === 1 &&
+        (!types || types.has("simplified")) &&
+        !skip.has(rule.id) && !skip.has(rule.match)) {
+      simplified.set(rule.match, rule);
+    }
+  }
+  if (simplified.size) {
+    for (let i = 0; i < text.length; i++) {
+      const rule = simplified.get(text[i]);
+      if (rule) {
+        candidates.push({ rule, start: i, end: i + 1, text: text[i],
+                          suggest: rule.suggest, autofix: rule.autofix });
+      }
+    }
+  }
+  for (const rule of rules) {
+    if (rule.type === "simplified" && rule.match.length === 1) continue;
     if (types && !types.has(rule.type)) continue;
     if (skip.has(rule.id) || skip.has(rule.match)) continue;
     const english = isEnglish(rule.match);

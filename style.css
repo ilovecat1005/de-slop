@@ -50,11 +50,20 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, mark:focus-vi
 .annotated { white-space: pre-wrap; word-break: break-word; line-height: 2; min-height: 200px; }
 mark { background: transparent; color: inherit; cursor: pointer; padding: 0 1px; }
 mark.cn-term { border-bottom: 3px solid var(--cn); }
-mark.filler { border-bottom: 3px wavy var(--filler); }
+mark.filler {
+  border-bottom: none;
+  text-decoration: underline wavy var(--filler) 2px;
+  text-underline-offset: 4px;
+}
 mark.simplified { border-bottom: 3px double var(--simp); }
 mark.term { border-bottom: 3px dotted var(--term); }
 mark.accepted { opacity: .45; text-decoration: line-through; }
+mark.filler.accepted {
+  text-decoration: line-through underline wavy var(--filler) 2px;
+  text-underline-offset: 4px;
+}
 mark.skipped { opacity: .45; border-bottom-color: var(--muted); }
+mark.filler.skipped { text-decoration-color: var(--muted); }
 mark.current { background: color-mix(in srgb, var(--accent) 18%, transparent); }
 .detail { border-top: 2px solid var(--text); margin-top: 14px; padding-top: 12px; }
 .detail .suggest { font-size: 1.1rem; }
