@@ -1,0 +1,996 @@
+[
+ {
+  "id": "filler-del-01",
+  "type": "filler",
+  "match": "總而言之，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "總而言之，這個方案可以執行。",
+    "總而言之，我們先看數據再決定。"
+   ],
+   "miss": [
+    "火車誤點十分鐘，我們先去買咖啡。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-02",
+  "type": "filler",
+  "match": "綜上所述，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "綜上所述，這個方案可以執行。",
+    "綜上所述，我們先看數據再決定。"
+   ],
+   "miss": [
+    "火車誤點十分鐘，我們先去買咖啡。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-03",
+  "type": "filler",
+  "match": "簡而言之，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "簡而言之，這個方案可以執行。",
+    "簡而言之，我們先看數據再決定。"
+   ],
+   "miss": [
+    "火車誤點十分鐘，我們先去買咖啡。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-04",
+  "type": "filler",
+  "match": "值得注意的是，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "值得注意的是，這個方案可以執行。",
+    "值得注意的是，我們先看數據再決定。"
+   ],
+   "miss": [
+    "這本書寫得平實，沒有多餘的修飾。",
+    "今天天氣很好，我們去河濱散步吧。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-05",
+  "type": "filler",
+  "match": "值得一提的是，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "值得一提的是，這個方案可以執行。",
+    "值得一提的是，我們先看數據再決定。"
+   ],
+   "miss": [
+    "這本書寫得平實，沒有多餘的修飾。",
+    "今天天氣很好，我們去河濱散步吧。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-06",
+  "type": "filler",
+  "match": "不難發現，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "不難發現，這個方案可以執行。",
+    "不難發現，我們先看數據再決定。"
+   ],
+   "miss": [
+    "火車誤點十分鐘，我們先去買咖啡。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-07",
+  "type": "filler",
+  "match": "眾所周知，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "眾所周知，這個方案可以執行。",
+    "眾所周知，我們先看數據再決定。"
+   ],
+   "miss": [
+    "火車誤點十分鐘，我們先去買咖啡。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-08",
+  "type": "filler",
+  "match": "眾所皆知，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "眾所皆知，這個方案可以執行。",
+    "眾所皆知，我們先看數據再決定。"
+   ],
+   "miss": [
+    "火車誤點十分鐘，我們先去買咖啡。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-09",
+  "type": "filler",
+  "match": "毫無疑問地，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "毫無疑問地，這個方案可以執行。",
+    "毫無疑問地，我們先看數據再決定。"
+   ],
+   "miss": [
+    "他每天早上跑步五公里，已經堅持半年。",
+    "孩子們在公園裡玩得很開心。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-10",
+  "type": "filler",
+  "match": "毫無疑問，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "毫無疑問，這個方案可以執行。",
+    "毫無疑問，我們先看數據再決定。"
+   ],
+   "miss": [
+    "火車誤點十分鐘，我們先去買咖啡。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-11",
+  "type": "filler",
+  "match": "顯而易見地，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "顯而易見地，這個方案可以執行。",
+    "顯而易見地，我們先看數據再決定。"
+   ],
+   "miss": [
+    "他每天早上跑步五公里，已經堅持半年。",
+    "孩子們在公園裡玩得很開心。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-12",
+  "type": "filler",
+  "match": "不可否認地，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "不可否認地，這個方案可以執行。",
+    "不可否認地，我們先看數據再決定。"
+   ],
+   "miss": [
+    "他每天早上跑步五公里，已經堅持半年。",
+    "孩子們在公園裡玩得很開心。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-13",
+  "type": "filler",
+  "match": "在我看來，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "在我看來，這個方案可以執行。",
+    "在我看來，我們先看數據再決定。"
+   ],
+   "miss": [
+    "火車誤點十分鐘，我們先去買咖啡。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-14",
+  "type": "filler",
+  "match": "不得不說，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "不得不說，這個方案可以執行。",
+    "不得不說，我們先看數據再決定。"
+   ],
+   "miss": [
+    "火車誤點十分鐘，我們先去買咖啡。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-15",
+  "type": "filler",
+  "match": "可以這麼說，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "可以這麼說，這個方案可以執行。",
+    "可以這麼說，我們先看數據再決定。"
+   ],
+   "miss": [
+    "他每天早上跑步五公里，已經堅持半年。",
+    "孩子們在公園裡玩得很開心。"
+   ]
+  }
+ },
+ {
+  "id": "filler-del-16",
+  "type": "filler",
+  "match": "在某種程度上，",
+  "suggest": "",
+  "reason": "AI 套話開場白，拿掉句子更直接",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "在某種程度上，這個方案可以執行。",
+    "在某種程度上，我們先看數據再決定。"
+   ],
+   "miss": [
+    "這本書寫得平實，沒有多餘的修飾。",
+    "今天天氣很好，我們去河濱散步吧。"
+   ]
+  }
+ },
+ {
+  "id": "filler-adv-01",
+  "type": "filler",
+  "match": "有效地",
+  "suggest": "",
+  "reason": "空洞副詞，多半拿掉不影響句意",
+  "except": [
+   "有效地址",
+   "有效期",
+   "有效日期"
+  ],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "這個方法可以有效地提升效率。",
+    "新流程有效地縮短了等待時間。"
+   ],
+   "miss": [
+    "請輸入有效地址。",
+    "這份證件在有效期限內。"
+   ]
+  }
+ },
+ {
+  "id": "filler-adv-02",
+  "type": "filler",
+  "match": "更好地",
+  "suggest": "",
+  "reason": "空洞副詞，多半拿掉不影響句意",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "這個方法可以更好地提升效率。",
+    "新流程更好地縮短了等待時間。"
+   ],
+   "miss": [
+    "這份報告我明天早上交給你。",
+    "她把檔案放在桌面上，轉身去倒水。"
+   ]
+  }
+ },
+ {
+  "id": "filler-adv-03",
+  "type": "filler",
+  "match": "極大地",
+  "suggest": "",
+  "reason": "空洞副詞，多半拿掉不影響句意",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "這個方法可以極大地提升效率。",
+    "新流程極大地縮短了等待時間。"
+   ],
+   "miss": [
+    "會議改到下午三點，記得帶筆電。",
+    "這家麵店的湯頭很清爽，值得再來。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-del-01",
+  "type": "filler",
+  "match": "It is worth noting that ",
+  "suggest": "",
+  "reason": "英文 AI 套話開場白",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "It is worth noting that the deadline is Friday.",
+    "It is worth noting that the plan works."
+   ],
+   "miss": [
+    "今天天氣很好，我們去河濱散步吧。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-del-02",
+  "type": "filler",
+  "match": "It's worth noting that ",
+  "suggest": "",
+  "reason": "英文 AI 套話開場白",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "It's worth noting that the deadline is Friday.",
+    "It's worth noting that the plan works."
+   ],
+   "miss": [
+    "這份報告我明天早上交給你。",
+    "會議改到下午三點，記得帶筆電。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-del-03",
+  "type": "filler",
+  "match": "It is important to note that ",
+  "suggest": "",
+  "reason": "英文 AI 套話開場白",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "It is important to note that the deadline is Friday.",
+    "It is important to note that the plan works."
+   ],
+   "miss": [
+    "會議改到下午三點，記得帶筆電。",
+    "她把檔案放在桌面上，轉身去倒水。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-del-04",
+  "type": "filler",
+  "match": "It's important to note that ",
+  "suggest": "",
+  "reason": "英文 AI 套話開場白",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "It's important to note that the deadline is Friday.",
+    "It's important to note that the plan works."
+   ],
+   "miss": [
+    "她把檔案放在桌面上，轉身去倒水。",
+    "這家麵店的湯頭很清爽，值得再來。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-del-05",
+  "type": "filler",
+  "match": "In today's fast-paced world, ",
+  "suggest": "",
+  "reason": "英文 AI 套話開場白",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "In today's fast-paced world, the deadline is Friday.",
+    "In today's fast-paced world, the plan works."
+   ],
+   "miss": [
+    "這家麵店的湯頭很清爽，值得再來。",
+    "火車誤點十分鐘，我們先去買咖啡。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-del-06",
+  "type": "filler",
+  "match": "Needless to say, ",
+  "suggest": "",
+  "reason": "英文 AI 套話開場白",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "Needless to say, the deadline is Friday.",
+    "Needless to say, the plan works."
+   ],
+   "miss": [
+    "火車誤點十分鐘，我們先去買咖啡。",
+    "他每天早上跑步五公里，已經堅持半年。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-del-07",
+  "type": "filler",
+  "match": "It goes without saying that ",
+  "suggest": "",
+  "reason": "英文 AI 套話開場白",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "It goes without saying that the deadline is Friday.",
+    "It goes without saying that the plan works."
+   ],
+   "miss": [
+    "他每天早上跑步五公里，已經堅持半年。",
+    "這本書寫得平實，沒有多餘的修飾。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-del-08",
+  "type": "filler",
+  "match": "At its core, ",
+  "suggest": "",
+  "reason": "英文 AI 套話開場白",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "At its core, the deadline is Friday.",
+    "At its core, the plan works."
+   ],
+   "miss": [
+    "這本書寫得平實，沒有多餘的修飾。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-01",
+  "type": "filler",
+  "match": "至關重要的一環",
+  "suggest": "重要的一環",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這份文件提到了至關重要的一環，需要確認用法。",
+    "我們正在討論至關重要的一環的問題。"
+   ],
+   "miss": [
+    "這份文件提到了重要的一環，用法沒有問題。",
+    "這本書寫得平實，沒有多餘的修飾。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-02",
+  "type": "filler",
+  "match": "至關重要",
+  "suggest": "非常重要",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這份文件提到了至關重要，需要確認用法。",
+    "我們正在討論至關重要的問題。"
+   ],
+   "miss": [
+    "這份文件提到了非常重要，用法沒有問題。",
+    "這家麵店的湯頭很清爽，值得再來。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-03",
+  "type": "filler",
+  "match": "不僅僅是",
+  "suggest": "不只是",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這份文件提到了不僅僅是，需要確認用法。",
+    "我們正在討論不僅僅是的問題。"
+   ],
+   "miss": [
+    "這份文件提到了不只是，用法沒有問題。",
+    "這家麵店的湯頭很清爽，值得再來。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-04",
+  "type": "filler",
+  "match": "各式各樣的",
+  "suggest": "各種",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這份文件提到了各式各樣的，需要確認用法。",
+    "我們正在討論各式各樣的的問題。"
+   ],
+   "miss": [
+    "這份文件提到了各種，用法沒有問題。",
+    "火車誤點十分鐘，我們先去買咖啡。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-05",
+  "type": "filler",
+  "match": "各式各樣",
+  "suggest": "各種",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這份文件提到了各式各樣，需要確認用法。",
+    "我們正在討論各式各樣的問題。"
+   ],
+   "miss": [
+    "這份文件提到了各種，用法沒有問題。",
+    "這家麵店的湯頭很清爽，值得再來。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-06",
+  "type": "filler",
+  "match": "提供強大的",
+  "suggest": "提供",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "這份文件提到了提供強大的，需要確認用法。",
+    "我們正在討論提供強大的的問題。"
+   ],
+   "miss": [
+    "這份文件提到了提供，用法沒有問題。",
+    "火車誤點十分鐘，我們先去買咖啡。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-07",
+  "type": "filler",
+  "match": "帶來了前所未有的",
+  "suggest": "帶來了新的",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "這份文件提到了帶來了前所未有的，需要確認用法。",
+    "我們正在討論帶來了前所未有的的問題。"
+   ],
+   "miss": [
+    "這份文件提到了帶來了新的，用法沒有問題。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-08",
+  "type": "filler",
+  "match": "旨在",
+  "suggest": "目的是",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這份文件提到了旨在，需要確認用法。",
+    "我們正在討論旨在的問題。"
+   ],
+   "miss": [
+    "這份文件提到了目的是，用法沒有問題。",
+    "會議改到下午三點，記得帶筆電。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-09",
+  "type": "filler",
+  "match": "助力",
+  "suggest": "幫助",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [
+   "輔助力"
+  ],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "這個工具可以助力團隊成長。",
+    "新功能助力使用者完成工作。"
+   ],
+   "miss": [
+    "這款輔助力道很強。",
+    "他是團隊的一大助力。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-10",
+  "type": "filler",
+  "match": "深入探討",
+  "suggest": "深入討論",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "這份文件提到了深入探討，需要確認用法。",
+    "我們正在討論深入探討的問題。"
+   ],
+   "miss": [
+    "這份文件提到了深入討論，用法沒有問題。",
+    "這家麵店的湯頭很清爽，值得再來。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-11",
+  "type": "filler",
+  "match": "進行深入的",
+  "suggest": "深入",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "這份文件提到了進行深入的，需要確認用法。",
+    "我們正在討論進行深入的的問題。"
+   ],
+   "miss": [
+    "這份文件提到了深入，用法沒有問題。",
+    "火車誤點十分鐘，我們先去買咖啡。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-12",
+  "type": "filler",
+  "match": "進行優化",
+  "suggest": "優化",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這份文件提到了進行優化，需要確認用法。",
+    "我們正在討論進行優化的問題。"
+   ],
+   "miss": [
+    "這份文件提到了優化，用法沒有問題。",
+    "這家麵店的湯頭很清爽，值得再來。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-13",
+  "type": "filler",
+  "match": "進行修改",
+  "suggest": "修改",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這份文件提到了進行修改，需要確認用法。",
+    "我們正在討論進行修改的問題。"
+   ],
+   "miss": [
+    "這份文件提到了修改，用法沒有問題。",
+    "這家麵店的湯頭很清爽，值得再來。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-14",
+  "type": "filler",
+  "match": "進行討論",
+  "suggest": "討論",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這份文件提到了進行討論，需要確認用法。",
+    "我們正在討論進行討論的問題。"
+   ],
+   "miss": [
+    "這份文件提到了討論，用法沒有問題。",
+    "這家麵店的湯頭很清爽，值得再來。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-15",
+  "type": "filler",
+  "match": "進行分析",
+  "suggest": "分析",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這份文件提到了進行分析，需要確認用法。",
+    "我們正在討論進行分析的問題。"
+   ],
+   "miss": [
+    "這份文件提到了分析，用法沒有問題。",
+    "這家麵店的湯頭很清爽，值得再來。"
+   ]
+  }
+ },
+ {
+  "id": "filler-rep-16",
+  "type": "filler",
+  "match": "做出了重大的",
+  "suggest": "做出重要的",
+  "reason": "AI 套話或空泛用詞，換成平實說法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "這份文件提到了做出了重大的，需要確認用法。",
+    "我們正在討論做出了重大的的問題。"
+   ],
+   "miss": [
+    "這份文件提到了做出重要的，用法沒有問題。",
+    "他每天早上跑步五公里，已經堅持半年。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-rep-01",
+  "type": "filler",
+  "match": "utilize",
+  "suggest": "use",
+  "reason": "英文空泛用詞，換成簡單說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "We should utilize this tool today.",
+    "Please utilize the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了use，用法沒有問題。",
+    "這本書寫得平實，沒有多餘的修飾。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-rep-02",
+  "type": "filler",
+  "match": "leverage",
+  "suggest": "use",
+  "reason": "英文空泛用詞，換成簡單說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "We should leverage this tool today.",
+    "Please leverage the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了use，用法沒有問題。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-rep-03",
+  "type": "filler",
+  "match": "commence",
+  "suggest": "begin",
+  "reason": "英文空泛用詞，換成簡單說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "We should commence this tool today.",
+    "Please commence the form before Friday."
+   ],
+   "miss": [
+    "The commencement ceremony is on Friday.",
+    "今天天氣很好，我們去河濱散步吧。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-rep-04",
+  "type": "filler",
+  "match": "endeavor to",
+  "suggest": "try to",
+  "reason": "英文空泛用詞，換成簡單說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "We should endeavor to this tool today.",
+    "Please endeavor to the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了try to，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-rep-05",
+  "type": "filler",
+  "match": "furthermore",
+  "suggest": "also",
+  "reason": "英文空泛用詞，換成簡單說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "We should furthermore this tool today.",
+    "Please furthermore the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了also，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-rep-06",
+  "type": "filler",
+  "match": "moreover",
+  "suggest": "also",
+  "reason": "英文空泛用詞，換成簡單說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "We should moreover this tool today.",
+    "Please moreover the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了also，用法沒有問題。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-rep-07",
+  "type": "filler",
+  "match": "in order to",
+  "suggest": "to",
+  "reason": "英文空泛用詞，換成簡單說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "We should in order to this tool today.",
+    "Please in order to the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了to，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-rep-08",
+  "type": "filler",
+  "match": "due to the fact that",
+  "suggest": "because",
+  "reason": "英文空泛用詞，換成簡單說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "We should due to the fact that this tool today.",
+    "Please due to the fact that the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了because，用法沒有問題。",
+    "今天天氣很好，我們去河濱散步吧。"
+   ]
+  }
+ },
+ {
+  "id": "filler-en-rep-09",
+  "type": "filler",
+  "match": "a testament to",
+  "suggest": "proof of",
+  "reason": "英文空泛用詞，換成簡單說法",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "We should a testament to this tool today.",
+    "Please a testament to the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了proof of，用法沒有問題。",
+    "這家麵店的湯頭很清爽，值得再來。"
+   ]
+  }
+ }
+]

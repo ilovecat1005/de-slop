@@ -1,99 +1,245 @@
-import { clean, DELETE_RULES, REPLACE_RULES, FLAG_RULES } from "./rules.js";
+import { checkText, applyMarks, loadRules } from "./checker.js";
+import { TERMS, CATEGORIES } from "./glossary-terms.js";
 
-const input = document.getElementById("input");
-const output = document.getElementById("output");
-const stats = document.getElementById("stats");
-const copyBtn = document.getElementById("copy-btn");
-const clearBtn = document.getElementById("clear-btn");
-const rulesList = document.getElementById("rules-list");
+const $ = (id) => document.getElementById(id);
+const TYPE_LABEL = {
+  "cn-term": "中國用語", filler: "AI 套話", simplified: "簡體字", term: "AI 術語",
+};
 
-let lastResult = { result: "" };
-let view = "diff";
-let debounceTimer = 0;
+let rules = [];
+let marks = [];
+let current = -1;
+let history = [];
+const skipKey = "de-slop-skip";
+let skip = new Set(JSON.parse(localStorage.getItem(skipKey) || "[]"));
 
-input.addEventListener("input", () => {
-  clearTimeout(debounceTimer);
-  debounceTimer = setTimeout(run, 350);
-});
-document.querySelectorAll('input[name="view"]').forEach((radio) => {
-  radio.addEventListener("change", () => { view = radio.value; render(); });
-});
-copyBtn.addEventListener("click", async () => {
-  if (!lastResult.result) return;
-  await navigator.clipboard.writeText(lastResult.result);
-  const original = copyBtn.textContent;
-  copyBtn.textContent = "已複製";
-  setTimeout(() => { copyBtn.textContent = original; }, 1200);
-});
-clearBtn.addEventListener("click", () => {
-  input.value = "";
-  run();
-  input.focus();
-});
+const darkQuery = window.matchMedia("(prefers-color-scheme: dark)");
+function applyTheme(dark) {
+  document.body.dataset.theme = dark ? "dark" : "light";
+  $("theme-toggle").textContent = dark ? "淺色" : "深色";
+}
+applyTheme(darkQuery.matches);
+$("theme-toggle").addEventListener("click", () =>
+  applyTheme(document.body.dataset.theme !== "dark"));
 
-function run() {
-  lastResult = clean(input.value);
-  render();
+function enabledTypes() {
+  return [...document.querySelectorAll("[data-type]:checked")].map((el) => el.dataset.type);
 }
 
-function render() {
-  const { segments, deleted, replaced, flagged } = lastResult;
+function runCheck(keepDecisions = false) {
+  const text = $("input").value;
+  const previous = new Map(marks.map((m) => [`${m.start}-${m.end}-${m.rule.id}`, m.decision]));
+  marks = checkText(text, rules, { types: enabledTypes(), skip })
+    .map((m) => ({
+      ...m,
+      decision: keepDecisions ? previous.get(`${m.start}-${m.end}-${m.rule.id}`) : undefined,
+    }));
+  if (current >= marks.length) current = marks.length - 1;
+  renderAnnotated();
+  renderDetail();
+  const pending = marks.filter((m) => !m.decision).length;
+  $("status").textContent = text
+    ? `共 ${marks.length} 項標記，待決定 ${pending} 項。`
+    : "";
+}
 
-  if (!input.value.trim()) {
-    output.innerHTML = '<p class="muted">結果會在這裡出現。</p>';
-    stats.textContent = "";
+function renderAnnotated() {
+  const text = $("input").value;
+  const box = $("annotated");
+  box.textContent = "";
+  let last = 0;
+  marks.forEach((mark, i) => {
+    box.append(document.createTextNode(text.slice(last, mark.start)));
+    const el = document.createElement("mark");
+    el.className = mark.rule.type +
+      (mark.decision === "accepted" ? " accepted" : "") +
+      (mark.decision === "skipped" ? " skipped" : "") +
+      (i === current ? " current" : "");
+    el.textContent = mark.decision === "accepted" && mark.suggest ? mark.suggest : mark.text;
+    el.tabIndex = 0;
+    el.title = `${TYPE_LABEL[mark.rule.type]}：${mark.rule.reason}`;
+    el.addEventListener("click", () => select(i));
+    el.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(i); }
+    });
+    box.append(el);
+    last = mark.end;
+  });
+  box.append(document.createTextNode(text.slice(last)));
+  if (!text) box.innerHTML = '<span class="muted">標示會出現在這裡。</span>';
+}
+
+function select(i) {
+  current = i;
+  renderAnnotated();
+  renderDetail();
+}
+
+function renderDetail() {
+  const box = $("detail");
+  const mark = marks[current];
+  if (!mark) {
+    box.innerHTML = '<p class="muted">點文章裡的標示，或按 N 跳到下一項，這裡會顯示建議與原因。</p>';
     return;
   }
-
-  if (view === "plain") {
-    output.textContent = lastResult.result;
-  } else {
-    output.textContent = "";
-    for (const seg of segments) {
-      if (seg.kind === "plain") { output.append(seg.text); continue; }
-      if (seg.kind === "deleted") {
-        const el = document.createElement("del");
-        el.textContent = seg.text;
-        output.append(el);
-      } else if (seg.kind === "replaced") {
-        const el = document.createElement("ins");
-        el.textContent = seg.replacement;
-        el.title = `原文字：${seg.text}`;
-        output.append(el);
-      } else {
-        const el = document.createElement("mark");
-        el.textContent = seg.text;
-        el.title = "樣板詞，請自行判斷要不要改";
-        output.append(el);
-      }
-    }
+  box.innerHTML = "";
+  const title = document.createElement("div");
+  title.innerHTML = `<b>${TYPE_LABEL[mark.rule.type]}</b>「${esc(mark.text)}」` +
+    (mark.suggest ? ` → <span class="suggest">${esc(mark.suggest)}</span>` : " → 建議刪除");
+  const reason = document.createElement("p");
+  reason.textContent = mark.rule.reason + (mark.autofix ? "" : "（多義或需看語境，不自動改）");
+  const actions = document.createElement("div");
+  actions.className = "actions";
+  for (const [label, fn] of [
+    ["修改（A）", () => decide("accepted")],
+    ["略過（S）", () => decide("skipped")],
+    ["這個詞都略過", skipWord],
+    ["下一項（N）", next],
+  ]) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = label;
+    btn.addEventListener("click", fn);
+    actions.append(btn);
   }
-
-  const parts = [];
-  if (deleted) parts.push(`刪除填充詞 <b>${deleted}</b> 處`);
-  if (replaced) parts.push(`替換用詞 <b>${replaced}</b> 處`);
-  if (flagged) parts.push(`標記樣板詞 <b>${flagged}</b> 處（未更動）`);
-  stats.innerHTML = parts.length ? parts.join("、") : "没有找到可以清理的地方。這文字本来就很乾淨，或規則還没涵蓋到。";
+  box.append(title, reason, actions);
 }
 
-function renderRules() {
-  const group = (title, items, cls, showArrow) => {
-    const h3 = document.createElement("h3");
-    h3.textContent = title;
-    const ul = document.createElement("ul");
-    ul.className = "rule-list";
-    for (const item of items) {
-      const li = document.createElement("li");
-      li.className = cls;
-      li.textContent = showArrow ? item.join(" → ") : item;
-      ul.append(li);
-    }
-    rulesList.append(h3, ul);
-  };
-  group("整段刪除（加了也不影響句意）", DELETE_RULES, "del", false);
-  group("替換成更自然的說法", REPLACE_RULES, "rep", true);
-  group("只標記、由你判斷", FLAG_RULES, "flag", false);
+function decide(decision) {
+  if (!marks[current]) return;
+  history.push(marks.map((m) => m.decision));
+  marks[current].decision = decision;
+  renderAnnotated();
+  renderDetail();
+  next();
 }
 
-renderRules();
-run();
+function skipWord() {
+  const mark = marks[current];
+  if (!mark) return;
+  history.push(marks.map((m) => m.decision));
+  skip.add(mark.rule.id);
+  localStorage.setItem(skipKey, JSON.stringify([...skip]));
+  runCheck(true);
+}
+
+function next() {
+  if (!marks.length) return;
+  let i = current;
+  for (let step = 0; step < marks.length; step++) {
+    i = (i + 1) % marks.length;
+    if (!marks[i].decision) break;
+  }
+  select(i);
+}
+
+function undo() {
+  const previous = history.pop();
+  if (!previous) return;
+  marks.forEach((m, i) => { m.decision = previous[i]; });
+  renderAnnotated();
+  renderDetail();
+}
+
+$("input").addEventListener("input", () => { history = []; current = -1; runCheck(); });
+document.querySelectorAll("[data-type]").forEach((el) =>
+  el.addEventListener("change", () => runCheck(true)));
+$("undo").addEventListener("click", undo);
+$("clear-skip").addEventListener("click", () => {
+  skip = new Set();
+  localStorage.removeItem(skipKey);
+  runCheck(true);
+  $("status").textContent = "略過清單已清除。";
+});
+$("copy-result").addEventListener("click", async () => {
+  const out = applyMarks($("input").value,
+    marks.map((m) => ({ ...m, accepted: m.decision === "accepted" })));
+  await navigator.clipboard.writeText(out);
+  $("status").textContent = "修改後全文已複製。";
+});
+$("copy-list").addEventListener("click", async () => {
+  const lines = marks.map((m) =>
+    `${TYPE_LABEL[m.rule.type]}：「${m.text}」→「${m.suggest || "（刪除）"}」` +
+    `（${m.decision === "accepted" ? "已修改" : m.decision === "skipped" ? "已略過" : "待決定"}）${m.rule.reason}`);
+  await navigator.clipboard.writeText(lines.join("\n"));
+  $("status").textContent = "修改清單已複製。";
+});
+document.addEventListener("keydown", (e) => {
+  if (/TEXTAREA|INPUT|SELECT/.test(document.activeElement?.tagName || "")) return;
+  const key = e.key.toLowerCase();
+  if (key === "n") next();
+  else if (key === "a") decide("accepted");
+  else if (key === "s") decide("skipped");
+  else if (key === "u") undo();
+});
+
+// 詞彙表
+let activeCategory = "全部";
+function renderChips() {
+  const chips = $("category-chips");
+  chips.textContent = "";
+  for (const cat of ["全部", ...CATEGORIES]) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "chip" + (cat === activeCategory ? " active" : "");
+    btn.textContent = cat;
+    btn.setAttribute("aria-pressed", String(cat === activeCategory));
+    btn.addEventListener("click", () => { activeCategory = cat; renderGlossary(); });
+    chips.append(btn);
+  }
+}
+function termSlug(term) {
+  return term.en.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+function renderGlossary() {
+  renderChips();
+  const q = $("glossary-query").value.trim().toLowerCase();
+  const box = $("glossary-cards");
+  box.textContent = "";
+  let shown = 0;
+  for (const term of TERMS) {
+    if (activeCategory !== "全部" && term.category !== activeCategory) continue;
+    const haystack = `${term.en} ${term.zh} ${term.body} ${term.note || ""}`.toLowerCase();
+    if (q && !haystack.includes(q)) continue;
+    shown++;
+    const card = document.createElement("article");
+    card.className = "term-card";
+    card.id = `term-${termSlug(term)}`;
+    card.innerHTML =
+      `<h3>${esc(term.en)}　<span class="zh">${esc(term.zh)}</span>` +
+      `<span class="cat">${esc(term.category)}</span></h3><p>${esc(term.body)}</p>` +
+      (term.note ? `<p class="muted"><b>台灣用法：</b>${esc(term.note)}</p>` : "") +
+      (term.example ? `<p>例：${esc(term.example)}</p>` : "") +
+      `<p><a href="#term-${termSlug(term)}">這個詞的連結</a></p>`;
+    box.append(card);
+  }
+  $("glossary-empty").hidden = shown > 0;
+}
+$("glossary-query").addEventListener("input", renderGlossary);
+
+function showView(glossary) {
+  $("view-check").hidden = glossary;
+  $("view-glossary").hidden = !glossary;
+  $("tab-check").setAttribute("aria-pressed", String(!glossary));
+  $("tab-glossary").setAttribute("aria-pressed", String(glossary));
+  if (glossary) renderGlossary();
+}
+$("tab-check").addEventListener("click", () => showView(false));
+$("tab-glossary").addEventListener("click", () => showView(true));
+
+function esc(s) {
+  return String(s).replace(/[&<>"]/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+loadRules().then((loaded) => {
+  rules = loaded;
+  $("input").value =
+    "總而言之，這個視頻的質量很好，值得注意的是，我們要進行分析。\n" +
+    "請輸入有效地址，這款輔助力道很強。\n" +
+    "他说没问题，我们用 prompt 來助力團隊。";
+  runCheck();
+  if (location.hash.startsWith("#term-")) showView(true);
+}).catch((err) => {
+  $("status").textContent = `規則載入失敗：${err.message}`;
+});

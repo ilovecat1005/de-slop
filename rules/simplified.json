@@ -1,0 +1,2130 @@
+[
+ {
+  "id": "simp-001",
+  "type": "simplified",
+  "match": "没",
+  "suggest": "沒",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「没」字混進來了。",
+    "他寫的「没」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了沒，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-002",
+  "type": "simplified",
+  "match": "够",
+  "suggest": "夠",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「够」字混進來了。",
+    "他寫的「够」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了夠，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-003",
+  "type": "simplified",
+  "match": "来",
+  "suggest": "來",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「来」字混進來了。",
+    "他寫的「来」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了來，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-004",
+  "type": "simplified",
+  "match": "国",
+  "suggest": "國",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「国」字混進來了。",
+    "他寫的「国」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了國，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-005",
+  "type": "simplified",
+  "match": "这",
+  "suggest": "這",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「这」字混進來了。",
+    "他寫的「这」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了這，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-006",
+  "type": "simplified",
+  "match": "为",
+  "suggest": "為",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「为」字混進來了。",
+    "他寫的「为」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了為，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-007",
+  "type": "simplified",
+  "match": "与",
+  "suggest": "與",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「与」字混進來了。",
+    "他寫的「与」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了與，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-008",
+  "type": "simplified",
+  "match": "时",
+  "suggest": "時",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「时」字混進來了。",
+    "他寫的「时」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了時，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-009",
+  "type": "simplified",
+  "match": "对",
+  "suggest": "對",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「对」字混進來了。",
+    "他寫的「对」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了對，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-010",
+  "type": "simplified",
+  "match": "开",
+  "suggest": "開",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「开」字混進來了。",
+    "他寫的「开」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了開，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-011",
+  "type": "simplified",
+  "match": "关",
+  "suggest": "關",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「关」字混進來了。",
+    "他寫的「关」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了關，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-012",
+  "type": "simplified",
+  "match": "门",
+  "suggest": "門",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「门」字混進來了。",
+    "他寫的「门」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了門，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-013",
+  "type": "simplified",
+  "match": "问",
+  "suggest": "問",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「问」字混進來了。",
+    "他寫的「问」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了問，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-014",
+  "type": "simplified",
+  "match": "间",
+  "suggest": "間",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「间」字混進來了。",
+    "他寫的「间」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了間，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-015",
+  "type": "simplified",
+  "match": "阳",
+  "suggest": "陽",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「阳」字混進來了。",
+    "他寫的「阳」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了陽，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-016",
+  "type": "simplified",
+  "match": "阴",
+  "suggest": "陰",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「阴」字混進來了。",
+    "他寫的「阴」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了陰，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-017",
+  "type": "simplified",
+  "match": "际",
+  "suggest": "際",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「际」字混進來了。",
+    "他寫的「际」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了際，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-018",
+  "type": "simplified",
+  "match": "陆",
+  "suggest": "陸",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「陆」字混進來了。",
+    "他寫的「陆」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了陸，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-019",
+  "type": "simplified",
+  "match": "陈",
+  "suggest": "陳",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「陈」字混進來了。",
+    "他寫的「陈」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了陳，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-020",
+  "type": "simplified",
+  "match": "随",
+  "suggest": "隨",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「随」字混進來了。",
+    "他寫的「随」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了隨，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-021",
+  "type": "simplified",
+  "match": "难",
+  "suggest": "難",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「难」字混進來了。",
+    "他寫的「难」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了難，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-022",
+  "type": "simplified",
+  "match": "双",
+  "suggest": "雙",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「双」字混進來了。",
+    "他寫的「双」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了雙，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-023",
+  "type": "simplified",
+  "match": "欢",
+  "suggest": "歡",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「欢」字混進來了。",
+    "他寫的「欢」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了歡，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-024",
+  "type": "simplified",
+  "match": "观",
+  "suggest": "觀",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「观」字混進來了。",
+    "他寫的「观」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了觀，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-025",
+  "type": "simplified",
+  "match": "规",
+  "suggest": "規",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「规」字混進來了。",
+    "他寫的「规」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了規，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-026",
+  "type": "simplified",
+  "match": "觉",
+  "suggest": "覺",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「觉」字混進來了。",
+    "他寫的「觉」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了覺，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-027",
+  "type": "simplified",
+  "match": "览",
+  "suggest": "覽",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「览」字混進來了。",
+    "他寫的「览」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了覽，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-028",
+  "type": "simplified",
+  "match": "证",
+  "suggest": "證",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「证」字混進來了。",
+    "他寫的「证」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了證，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-029",
+  "type": "simplified",
+  "match": "评",
+  "suggest": "評",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「评」字混進來了。",
+    "他寫的「评」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了評，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-030",
+  "type": "simplified",
+  "match": "识",
+  "suggest": "識",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「识」字混進來了。",
+    "他寫的「识」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了識，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-031",
+  "type": "simplified",
+  "match": "话",
+  "suggest": "話",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「话」字混進來了。",
+    "他寫的「话」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了話，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-032",
+  "type": "simplified",
+  "match": "语",
+  "suggest": "語",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「语」字混進來了。",
+    "他寫的「语」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了語，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-033",
+  "type": "simplified",
+  "match": "读",
+  "suggest": "讀",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「读」字混進來了。",
+    "他寫的「读」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了讀，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-034",
+  "type": "simplified",
+  "match": "谁",
+  "suggest": "誰",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「谁」字混進來了。",
+    "他寫的「谁」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了誰，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-035",
+  "type": "simplified",
+  "match": "调",
+  "suggest": "調",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「调」字混進來了。",
+    "他寫的「调」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了調，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-036",
+  "type": "simplified",
+  "match": "谈",
+  "suggest": "談",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「谈」字混進來了。",
+    "他寫的「谈」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了談，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-037",
+  "type": "simplified",
+  "match": "请",
+  "suggest": "請",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「请」字混進來了。",
+    "他寫的「请」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了請，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-038",
+  "type": "simplified",
+  "match": "论",
+  "suggest": "論",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「论」字混進來了。",
+    "他寫的「论」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了論，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-039",
+  "type": "simplified",
+  "match": "设",
+  "suggest": "設",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「设」字混進來了。",
+    "他寫的「设」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了設，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-040",
+  "type": "simplified",
+  "match": "访",
+  "suggest": "訪",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「访」字混進來了。",
+    "他寫的「访」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了訪，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-041",
+  "type": "simplified",
+  "match": "许",
+  "suggest": "許",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「许」字混進來了。",
+    "他寫的「许」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了許，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-042",
+  "type": "simplified",
+  "match": "译",
+  "suggest": "譯",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「译」字混進來了。",
+    "他寫的「译」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了譯，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-043",
+  "type": "simplified",
+  "match": "试",
+  "suggest": "試",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「试」字混進來了。",
+    "他寫的「试」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了試，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-044",
+  "type": "simplified",
+  "match": "诗",
+  "suggest": "詩",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「诗」字混進來了。",
+    "他寫的「诗」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了詩，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-045",
+  "type": "simplified",
+  "match": "诚",
+  "suggest": "誠",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「诚」字混進來了。",
+    "他寫的「诚」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了誠，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-046",
+  "type": "simplified",
+  "match": "该",
+  "suggest": "該",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「该」字混進來了。",
+    "他寫的「该」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了該，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-047",
+  "type": "simplified",
+  "match": "详",
+  "suggest": "詳",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「详」字混進來了。",
+    "他寫的「详」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了詳，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-048",
+  "type": "simplified",
+  "match": "误",
+  "suggest": "誤",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「误」字混進來了。",
+    "他寫的「误」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了誤，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-049",
+  "type": "simplified",
+  "match": "说",
+  "suggest": "說",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「说」字混進來了。",
+    "他寫的「说」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了說，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-050",
+  "type": "simplified",
+  "match": "课",
+  "suggest": "課",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「课」字混進來了。",
+    "他寫的「课」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了課，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-051",
+  "type": "simplified",
+  "match": "参",
+  "suggest": "參",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「参」字混進來了。",
+    "他寫的「参」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了參，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-052",
+  "type": "simplified",
+  "match": "数",
+  "suggest": "數",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「数」字混進來了。",
+    "他寫的「数」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了數，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-053",
+  "type": "simplified",
+  "match": "据",
+  "suggest": "據",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「据」字混進來了。",
+    "他寫的「据」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了據，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-054",
+  "type": "simplified",
+  "match": "点",
+  "suggest": "點",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「点」字混進來了。",
+    "他寫的「点」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了點，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-055",
+  "type": "simplified",
+  "match": "击",
+  "suggest": "擊",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「击」字混進來了。",
+    "他寫的「击」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了擊，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-056",
+  "type": "simplified",
+  "match": "选",
+  "suggest": "選",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「选」字混進來了。",
+    "他寫的「选」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了選，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-057",
+  "type": "simplified",
+  "match": "项",
+  "suggest": "項",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「项」字混進來了。",
+    "他寫的「项」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了項，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-058",
+  "type": "simplified",
+  "match": "页",
+  "suggest": "頁",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「页」字混進來了。",
+    "他寫的「页」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了頁，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-059",
+  "type": "simplified",
+  "match": "标",
+  "suggest": "標",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「标」字混進來了。",
+    "他寫的「标」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了標，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-060",
+  "type": "simplified",
+  "match": "简",
+  "suggest": "簡",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「简」字混進來了。",
+    "他寫的「简」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了簡，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-061",
+  "type": "simplified",
+  "match": "单",
+  "suggest": "單",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「单」字混進來了。",
+    "他寫的「单」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了單，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-062",
+  "type": "simplified",
+  "match": "质",
+  "suggest": "質",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「质」字混進來了。",
+    "他寫的「质」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了質，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-063",
+  "type": "simplified",
+  "match": "产",
+  "suggest": "產",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「产」字混進來了。",
+    "他寫的「产」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了產，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-064",
+  "type": "simplified",
+  "match": "价",
+  "suggest": "價",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「价」字混進來了。",
+    "他寫的「价」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了價，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-065",
+  "type": "simplified",
+  "match": "买",
+  "suggest": "買",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「买」字混進來了。",
+    "他寫的「买」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了買，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-066",
+  "type": "simplified",
+  "match": "卖",
+  "suggest": "賣",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「卖」字混進來了。",
+    "他寫的「卖」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了賣，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-067",
+  "type": "simplified",
+  "match": "钱",
+  "suggest": "錢",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「钱」字混進來了。",
+    "他寫的「钱」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了錢，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-068",
+  "type": "simplified",
+  "match": "银",
+  "suggest": "銀",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「银」字混進來了。",
+    "他寫的「银」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了銀，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-069",
+  "type": "simplified",
+  "match": "账",
+  "suggest": "帳",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「账」字混進來了。",
+    "他寫的「账」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了帳，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-070",
+  "type": "simplified",
+  "match": "户",
+  "suggest": "戶",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「户」字混進來了。",
+    "他寫的「户」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了戶，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-071",
+  "type": "simplified",
+  "match": "储",
+  "suggest": "儲",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「储」字混進來了。",
+    "他寫的「储」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了儲，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-072",
+  "type": "simplified",
+  "match": "贷",
+  "suggest": "貸",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「贷」字混進來了。",
+    "他寫的「贷」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了貸，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-073",
+  "type": "simplified",
+  "match": "险",
+  "suggest": "險",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「险」字混進來了。",
+    "他寫的「险」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了險，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-074",
+  "type": "simplified",
+  "match": "医",
+  "suggest": "醫",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「医」字混進來了。",
+    "他寫的「医」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了醫，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-075",
+  "type": "simplified",
+  "match": "药",
+  "suggest": "藥",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「药」字混進來了。",
+    "他寫的「药」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了藥，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-076",
+  "type": "simplified",
+  "match": "护",
+  "suggest": "護",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「护」字混進來了。",
+    "他寫的「护」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了護，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-077",
+  "type": "simplified",
+  "match": "检",
+  "suggest": "檢",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「检」字混進來了。",
+    "他寫的「检」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了檢，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-078",
+  "type": "simplified",
+  "match": "验",
+  "suggest": "驗",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「验」字混進來了。",
+    "他寫的「验」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了驗，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-079",
+  "type": "simplified",
+  "match": "疗",
+  "suggest": "療",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「疗」字混進來了。",
+    "他寫的「疗」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了療，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-080",
+  "type": "simplified",
+  "match": "运",
+  "suggest": "運",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「运」字混進來了。",
+    "他寫的「运」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了運，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-081",
+  "type": "simplified",
+  "match": "动",
+  "suggest": "動",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「动」字混進來了。",
+    "他寫的「动」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了動，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-082",
+  "type": "simplified",
+  "match": "饮",
+  "suggest": "飲",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「饮」字混進來了。",
+    "他寫的「饮」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了飲，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-083",
+  "type": "simplified",
+  "match": "营",
+  "suggest": "營",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「营」字混進來了。",
+    "他寫的「营」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了營，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-084",
+  "type": "simplified",
+  "match": "养",
+  "suggest": "養",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「养」字混進來了。",
+    "他寫的「养」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了養，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-085",
+  "type": "simplified",
+  "match": "卫",
+  "suggest": "衛",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「卫」字混進來了。",
+    "他寫的「卫」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了衛，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-086",
+  "type": "simplified",
+  "match": "环",
+  "suggest": "環",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「环」字混進來了。",
+    "他寫的「环」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了環，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-087",
+  "type": "simplified",
+  "match": "废",
+  "suggest": "廢",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「废」字混進來了。",
+    "他寫的「废」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了廢，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-088",
+  "type": "simplified",
+  "match": "节",
+  "suggest": "節",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「节」字混進來了。",
+    "他寫的「节」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了節，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-089",
+  "type": "simplified",
+  "match": "减",
+  "suggest": "減",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「减」字混進來了。",
+    "他寫的「减」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了減，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-090",
+  "type": "simplified",
+  "match": "达",
+  "suggest": "達",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「达」字混進來了。",
+    "他寫的「达」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了達，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-091",
+  "type": "simplified",
+  "match": "准",
+  "suggest": "準",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「准」字混進來了。",
+    "他寫的「准」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了準，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-092",
+  "type": "simplified",
+  "match": "备",
+  "suggest": "備",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「备」字混進來了。",
+    "他寫的「备」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了備，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-093",
+  "type": "simplified",
+  "match": "计",
+  "suggest": "計",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「计」字混進來了。",
+    "他寫的「计」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了計，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-094",
+  "type": "simplified",
+  "match": "划",
+  "suggest": "劃",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「划」字混進來了。",
+    "他寫的「划」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了劃，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-095",
+  "type": "simplified",
+  "match": "执",
+  "suggest": "執",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「执」字混進來了。",
+    "他寫的「执」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了執，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-096",
+  "type": "simplified",
+  "match": "监",
+  "suggest": "監",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「监」字混進來了。",
+    "他寫的「监」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了監，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-097",
+  "type": "simplified",
+  "match": "审",
+  "suggest": "審",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「审」字混進來了。",
+    "他寫的「审」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了審，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-098",
+  "type": "simplified",
+  "match": "报",
+  "suggest": "報",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「报」字混進來了。",
+    "他寫的「报」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了報，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-099",
+  "type": "simplified",
+  "match": "汇",
+  "suggest": "匯",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「汇」字混進來了。",
+    "他寫的「汇」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了匯，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-100",
+  "type": "simplified",
+  "match": "总",
+  "suggest": "總",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「总」字混進來了。",
+    "他寫的「总」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了總，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-101",
+  "type": "simplified",
+  "match": "结",
+  "suggest": "結",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「结」字混進來了。",
+    "他寫的「结」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了結，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-102",
+  "type": "simplified",
+  "match": "议",
+  "suggest": "議",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「议」字混進來了。",
+    "他寫的「议」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了議，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-103",
+  "type": "simplified",
+  "match": "决",
+  "suggest": "決",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「决」字混進來了。",
+    "他寫的「决」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了決，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-104",
+  "type": "simplified",
+  "match": "举",
+  "suggest": "舉",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「举」字混進來了。",
+    "他寫的「举」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了舉，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-105",
+  "type": "simplified",
+  "match": "党",
+  "suggest": "黨",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「党」字混進來了。",
+    "他寫的「党」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了黨，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-106",
+  "type": "simplified",
+  "match": "军",
+  "suggest": "軍",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「军」字混進來了。",
+    "他寫的「军」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了軍，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-107",
+  "type": "simplified",
+  "match": "队",
+  "suggest": "隊",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「队」字混進來了。",
+    "他寫的「队」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了隊，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-108",
+  "type": "simplified",
+  "match": "师",
+  "suggest": "師",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「师」字混進來了。",
+    "他寫的「师」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了師，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-109",
+  "type": "simplified",
+  "match": "诉",
+  "suggest": "訴",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「诉」字混進來了。",
+    "他寫的「诉」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了訴，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-110",
+  "type": "simplified",
+  "match": "讼",
+  "suggest": "訟",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「讼」字混進來了。",
+    "他寫的「讼」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了訟，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-111",
+  "type": "simplified",
+  "match": "罚",
+  "suggest": "罰",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「罚」字混進來了。",
+    "他寫的「罚」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了罰，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "simp-112",
+  "type": "simplified",
+  "match": "狱",
+  "suggest": "獄",
+  "reason": "簡體字，改成繁體字",
+  "except": [],
+  "autofix": true,
+  "examples": {
+   "hit": [
+    "這裡有一個「狱」字混進來了。",
+    "他寫的「狱」應該改成繁體。"
+   ],
+   "miss": [
+    "這份文件提到了獄，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ }
+]

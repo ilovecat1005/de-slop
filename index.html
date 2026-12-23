@@ -3,56 +3,68 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>De-Slop — 去掉文字裡的 AI 味</title>
-  <meta name="description" content="貼上文字，清掉常見的 AI 腔調：填充開場白、空泛用詞、樣板句。在瀏覽器裡完成，文字不會離開你的電腦。" />
+  <title>台灣用語檢查 — 中國用語、AI 套話、簡體字</title>
+  <meta name="description" content="貼上文章，逐項標出中國用語、AI 套話與混入的簡體字，由你決定要不要改。文字只在瀏覽器運算。" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="top">
-    <div class="brand">De-Slop</div>
-    <a class="gh-link" href="https://github.com/ilovecat1005/de-slop" target="_blank" rel="noopener">GitHub</a>
+    <div>
+      <div class="brand">台灣用語檢查</div>
+      <div class="sub">中國用語、AI 套話、混入的簡體字，逐項說明原因，由你決定改不改。不自動改寫整篇，文字不離開瀏覽器。</div>
+    </div>
+    <div class="top-actions">
+      <button id="theme-toggle" type="button">深色</button>
+      <a class="gh-link" href="https://github.com/ilovecat1005/de-slop" target="_blank" rel="noopener">GitHub</a>
+    </div>
   </header>
 
-  <main>
-    <h1>去掉文字裡的 AI 味</h1>
-    <p class="tagline">
-      「總而言之」「至關重要」「It is important to note that」——這些句子一出口，大家就知道是 AI 寫的。
-      貼上文字，這裡會刪掉填充開場白、換掉空泛用詞、標記可疑的樣板詞。你可以逐項檢查再複製。
-    </p>
+  <nav class="tabs" aria-label="頁面">
+    <button id="tab-check" type="button" aria-pressed="true">文章檢查</button>
+    <button id="tab-glossary" type="button" aria-pressed="false">詞彙表</button>
+  </nav>
 
-    <div class="panes">
-      <section class="pane">
-        <div class="pane-head">
-          <h2>貼上文字</h2>
-          <button id="clear-btn" class="ghost small">清空</button>
-        </div>
-        <textarea id="input" placeholder="在此貼上要處理的文字…" spellcheck="false"></textarea>
-      </section>
+  <main id="view-check">
+    <section class="editor">
+      <label for="input">貼上文章</label>
+      <textarea id="input" rows="14" placeholder="把要檢查的文章貼在這裡…"></textarea>
+      <div class="type-toggles" aria-label="檢查類型">
+        <label><input type="checkbox" data-type="cn-term" checked /> 中國用語</label>
+        <label><input type="checkbox" data-type="filler" checked /> AI 套話</label>
+        <label><input type="checkbox" data-type="simplified" checked /> 簡體字</label>
+        <label><input type="checkbox" data-type="term" checked /> AI 術語</label>
+      </div>
+      <div class="actions">
+        <button id="copy-result" type="button">複製修改後全文</button>
+        <button id="copy-list" type="button">複製修改清單</button>
+        <button id="undo" type="button">復原（U）</button>
+        <button id="clear-skip" type="button">清除略過清單</button>
+      </div>
+      <p class="hint">鍵盤：N 下一項、A 修改、S 略過、U 復原。標示底線形狀依類型不同，不只靠顏色。</p>
+      <p id="status" aria-live="polite"></p>
+    </section>
 
-      <section class="pane">
-        <div class="pane-head">
-          <h2>處理結果</h2>
-          <button id="copy-btn" class="primary small">複製結果</button>
-        </div>
-        <div id="output" class="output"><p class="muted">結果會在這裡出現。</p></div>
-        <div class="view-toggle">
-          <label><input type="radio" name="view" value="diff" checked /> 顯示修改</label>
-          <label><input type="radio" name="view" value="plain" /> 純文字</label>
-        </div>
-      </section>
-    </div>
-
-    <p id="stats" class="stats"></p>
-
-    <details class="rules-box">
-      <summary>目前有哪些規則？</summary>
-      <div id="rules-list"></div>
-      <p class="muted">規則都寫在 <code>rules.js</code>，歡迎開 issue 或 PR 提交新的樣板句。判斷標準只有一個：拿掉或換掉之後，句子確實更自然。</p>
-    </details>
-
-    <p class="privacy">這一頁没有後端、没有統計、没有外部請求。你貼的文字只存在這個分頁裡。</p>
+    <section class="proof">
+      <h2>校對稿</h2>
+      <div id="annotated" class="annotated" aria-label="標示後的文章"></div>
+      <div id="detail" class="detail" aria-live="polite">
+        <p class="muted">點文章裡的標示，或按 N 跳到下一項，這裡會顯示建議與原因。</p>
+      </div>
+    </section>
   </main>
 
+  <main id="view-glossary" hidden>
+    <div class="glossary-tools">
+      <input id="glossary-query" type="search" placeholder="搜尋詞彙（英文或中文）" aria-label="搜尋詞彙" />
+      <div id="category-chips" class="chips"></div>
+    </div>
+    <div id="glossary-cards"></div>
+    <p id="glossary-empty" class="muted" hidden>沒有符合的詞條。</p>
+  </main>
+
+  <footer>
+    <p>規則公開在 <code>rules/</code>，每條附應抓與不應抓例句。檢查不能保證文章不會被判定為 AI 撰寫。</p>
+  </footer>
   <script type="module" src="app.js"></script>
 </body>
 </html>

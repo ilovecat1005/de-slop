@@ -1,0 +1,420 @@
+[
+ {
+  "id": "term-01",
+  "type": "term",
+  "match": "AI agent",
+  "suggest": "AI 代理",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should AI agent this tool today.",
+    "Please AI agent the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了AI 代理，用法沒有問題。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "term-02",
+  "type": "term",
+  "match": "context window",
+  "suggest": "上下文視窗",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should context window this tool today.",
+    "Please context window the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了上下文視窗，用法沒有問題。",
+    "這家麵店的湯頭很清爽，值得再來。"
+   ]
+  }
+ },
+ {
+  "id": "term-03",
+  "type": "term",
+  "match": "prompt",
+  "suggest": "提示",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should prompt this tool today.",
+    "Please prompt the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了提示，用法沒有問題。",
+    "他每天早上跑步五公里，已經堅持半年。"
+   ]
+  }
+ },
+ {
+  "id": "term-04",
+  "type": "term",
+  "match": "system prompt",
+  "suggest": "系統提示",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should system prompt this tool today.",
+    "Please system prompt the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了系統提示，用法沒有問題。",
+    "她把檔案放在桌面上，轉身去倒水。"
+   ]
+  }
+ },
+ {
+  "id": "term-05",
+  "type": "term",
+  "match": "token",
+  "suggest": "token（通常不翻）",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should token this tool today.",
+    "Please token the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了token，用法沒有問題。",
+    "火車誤點十分鐘，我們先去買咖啡。"
+   ]
+  }
+ },
+ {
+  "id": "term-06",
+  "type": "term",
+  "match": "hallucination",
+  "suggest": "幻覺",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should hallucination this tool today.",
+    "Please hallucination the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了幻覺，用法沒有問題。",
+    "她把檔案放在桌面上，轉身去倒水。"
+   ]
+  }
+ },
+ {
+  "id": "term-07",
+  "type": "term",
+  "match": "fine-tuning",
+  "suggest": "微調",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should fine-tuning this tool today.",
+    "Please fine-tuning the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了微調，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "term-08",
+  "type": "term",
+  "match": "inference",
+  "suggest": "推論",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should inference this tool today.",
+    "Please inference the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了推論，用法沒有問題。",
+    "孩子們在公園裡玩得很開心。"
+   ]
+  }
+ },
+ {
+  "id": "term-09",
+  "type": "term",
+  "match": "embedding",
+  "suggest": "向量嵌入",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should embedding this tool today.",
+    "Please embedding the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了向量嵌入，用法沒有問題。",
+    "孩子們在公園裡玩得很開心。"
+   ]
+  }
+ },
+ {
+  "id": "term-10",
+  "type": "term",
+  "match": "quantization",
+  "suggest": "量化",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should quantization this tool today.",
+    "Please quantization the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了量化，用法沒有問題。",
+    "會議改到下午三點，記得帶筆電。"
+   ]
+  }
+ },
+ {
+  "id": "term-11",
+  "type": "term",
+  "match": "distillation",
+  "suggest": "蒸餾",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should distillation this tool today.",
+    "Please distillation the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了蒸餾，用法沒有問題。",
+    "會議改到下午三點，記得帶筆電。"
+   ]
+  }
+ },
+ {
+  "id": "term-12",
+  "type": "term",
+  "match": "temperature",
+  "suggest": "溫度",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should temperature this tool today.",
+    "Please temperature the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了溫度，用法沒有問題。",
+    "這份報告我明天早上交給你。"
+   ]
+  }
+ },
+ {
+  "id": "term-13",
+  "type": "term",
+  "match": "multimodal",
+  "suggest": "多模態",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should multimodal this tool today.",
+    "Please multimodal the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了多模態，用法沒有問題。",
+    "今天天氣很好，我們去河濱散步吧。"
+   ]
+  }
+ },
+ {
+  "id": "term-14",
+  "type": "term",
+  "match": "prompt injection",
+  "suggest": "提示注入",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should prompt injection this tool today.",
+    "Please prompt injection the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了提示注入，用法沒有問題。",
+    "他每天早上跑步五公里，已經堅持半年。"
+   ]
+  }
+ },
+ {
+  "id": "term-15",
+  "type": "term",
+  "match": "guardrails",
+  "suggest": "護欄",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should guardrails this tool today.",
+    "Please guardrails the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了護欄，用法沒有問題。",
+    "今天天氣很好，我們去河濱散步吧。"
+   ]
+  }
+ },
+ {
+  "id": "term-16",
+  "type": "term",
+  "match": "benchmark",
+  "suggest": "基準測試",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should benchmark this tool today.",
+    "Please benchmark the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了基準測試，用法沒有問題。",
+    "孩子們在公園裡玩得很開心。"
+   ]
+  }
+ },
+ {
+  "id": "term-17",
+  "type": "term",
+  "match": "sandbox",
+  "suggest": "沙盒",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should sandbox this tool today.",
+    "Please sandbox the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了沙盒，用法沒有問題。",
+    "這本書寫得平實，沒有多餘的修飾。"
+   ]
+  }
+ },
+ {
+  "id": "term-18",
+  "type": "term",
+  "match": "deep dive into",
+  "suggest": "深入看",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should deep dive into this tool today.",
+    "Please deep dive into the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了深入看，用法沒有問題。",
+    "這家麵店的湯頭很清爽，值得再來。"
+   ]
+  }
+ },
+ {
+  "id": "term-19",
+  "type": "term",
+  "match": "game-changer",
+  "suggest": "重大改變",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should game-changer this tool today.",
+    "Please game-changer the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了重大改變，用法沒有問題。",
+    "會議改到下午三點，記得帶筆電。"
+   ]
+  }
+ },
+ {
+  "id": "term-20",
+  "type": "term",
+  "match": "cutting-edge",
+  "suggest": "先進的",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should cutting-edge this tool today.",
+    "Please cutting-edge the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了先進的，用法沒有問題。",
+    "會議改到下午三點，記得帶筆電。"
+   ]
+  }
+ },
+ {
+  "id": "term-21",
+  "type": "term",
+  "match": "seamless",
+  "suggest": "順暢的",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should seamless this tool today.",
+    "Please seamless the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了順暢的，用法沒有問題。",
+    "請把門關好，冷氣才不會跑掉。"
+   ]
+  }
+ },
+ {
+  "id": "term-22",
+  "type": "term",
+  "match": "empower",
+  "suggest": "讓……能夠",
+  "reason": "AI 術語，確認台灣用法",
+  "except": [],
+  "autofix": false,
+  "examples": {
+   "hit": [
+    "We should empower this tool today.",
+    "Please empower the form before Friday."
+   ],
+   "miss": [
+    "這份文件提到了讓……能夠，用法沒有問題。",
+    "這本書寫得平實，沒有多餘的修飾。"
+   ]
+  }
+ }
+]

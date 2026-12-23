@@ -1,0 +1,10 @@
+{
+  "name": "de-slop",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test.mjs && node tests/test_checker.mjs",
+    "eval": "node eval.mjs"
+  },
+  "license": "MIT"
+}
